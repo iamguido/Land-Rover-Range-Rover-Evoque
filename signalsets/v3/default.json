@@ -5301,6 +5301,240 @@
         }
       ],
       "rax": "7E8"
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05C2"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_05C2_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DEF tank sensor duty cycle (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF tank sensor duty cycle (percent). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05CF"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 5,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_05CF_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DEF purge pump commanded duty cycle (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF purge pump commanded duty cycle (percent). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05D0"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 5,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_05D0_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DEF pump commanded duty cycle (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF pump commanded duty cycle (percent). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05D1"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 5,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_05D1_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST SCR relay commanded state (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: SCR relay commanded state (state). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05FB"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_05FB_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DEF heater learned current threshold (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF heater learned current threshold (milliamps). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05FD"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_05FD_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DEF dosing valve overtemperature cumulative time (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF dosing valve overtemperature cumulative time (seconds). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "D940"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 10,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_D940_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Particulate matter sensor meander temperature (raw B0)",
+          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: Particulate matter sensor meander temperature (celsius). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "20FA"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_20FA_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DPF regeneration requested (raw B0)",
+          "description": "Experimental MY2025: unverified community report for Evoque L551; compatibility not demonstrated. Suspected quantity: DPF regeneration requested (state). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "20F2"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_UDS_20F2_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST DPF regeneration phase (raw B0)",
+          "description": "Experimental MY2025: unverified community report for Evoque L551; compatibility not demonstrated. Suspected quantity: DPF regeneration phase (state). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+        }
+      ]
     }
   ]
 }
