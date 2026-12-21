@@ -5721,19 +5721,35 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 10,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_67_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_ECT_1",
+          "path": "Engine.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
           },
-          "name": "TEST Coolant temperature sensors (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 67 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Engine coolant temperature 1",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_ECT_2",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Engine coolant temperature 2",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5748,19 +5764,52 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 10,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_68_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_IAT_11",
+          "path": "Engine.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "nullmin": -40,
+            "unit": "celsius"
           },
-          "name": "TEST Intake air temperature sensors (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 68 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Intake air temperature, bank 1, sensor 1",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_IAT_12",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "nullmin": -40,
+            "unit": "celsius"
+          },
+          "name": "Intake air temperature, bank 1, sensor 2",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_IAT_13",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 8,
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "nullmin": -40,
+            "unit": "celsius"
+          },
+          "name": "Intake air temperature, bank 1, sensor 3",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5775,19 +5824,95 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 5,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_69_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_EGR_A_CMD",
+          "path": "Engine.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
           },
-          "name": "TEST EGR control (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 69 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Commanded EGR A duty cycle/position",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGR_A_ACT",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
+          },
+          "name": "Actual EGR A duty cycle/position",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGR_A_ERR",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 8,
+            "max": 99.22,
+            "min": -100,
+            "mul": 100,
+            "div": 128,
+            "add": -100,
+            "unit": "percent"
+          },
+          "name": "EGR A error",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGR_B_CMD",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 32,
+            "len": 8,
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
+          },
+          "name": "Commanded EGR B duty cycle/position",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGR_B_ACT",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 40,
+            "len": 8,
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
+          },
+          "name": "Actual EGR B duty cycle/position",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGR_B_ERR",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "max": 99.22,
+            "min": -100,
+            "mul": 100,
+            "div": 128,
+            "add": -100,
+            "unit": "percent"
+          },
+          "name": "EGR B error",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5802,19 +5927,59 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 5,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_71_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_VGT_A_CMD",
+          "path": "Engine.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
           },
-          "name": "TEST Variable geometry turbo control (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 71 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Commanded variable geometry turbo A position",
+          "description": "0% is vanes bypassed, 100% vanes not bypassed. SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_VGT_A_ACT",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
+          },
+          "name": "Variable geometry turbo A position",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_VGT_A_STAT",
+          "path": "Engine.Generic",
+          "name": "Variable geometry turbo A control status",
+          "fmt": {
+            "bix": 46,
+            "len": 2,
+            "map": {
+              "1": {
+                "description": "Open loop, no fault present",
+                "value": "VGT_A_OL"
+              },
+              "2": {
+                "description": "Closed loop, no fault present",
+                "value": "VGT_A_CL"
+              },
+              "3": {
+                "description": "Fault present, VGT data unreliable",
+                "value": "VGT_A_FAULT"
+              }
+            }
+          },
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5829,19 +5994,20 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 5,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_73_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_EP_11",
+          "path": "Engine.Generic",
           "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "bix": 8,
+            "len": 16,
+            "max": 655.35,
+            "div": 100,
+            "unit": "kilopascal"
           },
-          "name": "TEST Exhaust pressure (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 73 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Exhaust pressure bank 1, sensor 1",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5856,19 +6022,21 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 10,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_77_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_CACT_11",
+          "path": "Engine.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
           },
-          "name": "TEST Charge air cooler temperature (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 77 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Charge air cooler temperature bank 1, sensor 1",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5883,19 +6051,67 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 10,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_78_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_EGT11",
+          "path": "Engine.Generic",
           "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "bix": 8,
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
           },
-          "name": "TEST Exhaust gas temperature (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 78 advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Exhaust gas temperature bank 1, sensor 1",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGT12",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Exhaust gas temperature bank 1, sensor 2",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGT13",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 40,
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Exhaust gas temperature bank 1, sensor 3",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGT14",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 56,
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Exhaust gas temperature bank 1, sensor 4",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5964,19 +6180,35 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 10,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_6B_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_EGRTA",
+          "path": "Engine.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
           },
-          "name": "TEST EGR temperature sensors (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 6B advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Exhaust Gas Recirculation Temp Sensor A (Bank 1, Sensor 1)",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_EGRTB",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 8,
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Exhaust Gas Recirculation Temp Sensor B (Bank 2, Sensor 1)",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -5991,19 +6223,33 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 5,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_6D_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_FRP_A_CMD",
+          "path": "Fuel.Generic",
           "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "bix": 8,
+            "len": 16,
+            "max": 655350,
+            "mul": 10,
+            "unit": "kilopascal"
           },
-          "name": "TEST Fuel pressure control (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 6D advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Commanded Fuel Rail Pressure A",
+          "description": "Displays commanded fuel rail pressure when the reading is referenced to atmosphere (gage pressure) SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_FRP_A",
+          "path": "Fuel.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 16,
+            "max": 655350,
+            "mul": 10,
+            "unit": "kilopascal"
+          },
+          "name": "Fuel Rail Pressure A",
+          "description": "Displays fuel rail pressure when the reading is referenced to atmosphere (gage pressure). SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -6018,19 +6264,22 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 5,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_7A_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_DPF1_DP",
+          "path": "Engine.Generic",
           "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "bix": 8,
+            "len": 16,
+            "max": 327.67,
+            "min": -327.68,
+            "div": 100,
+            "sign": true,
+            "unit": "kilopascal"
           },
-          "name": "TEST DPF differential pressure (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 7A advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Particulate filter bank 1 delta pressure",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -6045,19 +6294,37 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 10,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_7C_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_DPF1_INT",
+          "path": "Engine.Generic",
           "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "bix": 8,
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
           },
-          "name": "TEST DPF temperatures (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 7C advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Particulate filter bank 1 inlet temperature",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_DPF1_OUTT",
+          "path": "Engine.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Particulate filter bank 1 outlet temperature",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -6072,19 +6339,48 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 30,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_9B_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_DEF_CON",
+          "path": "Emissions.Generic",
           "fmt": {
+            "bix": 8,
             "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "max": 63.75,
+            "div": 4,
+            "unit": "percent"
           },
-          "name": "TEST DEF sensor data (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 9B advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "DEF concentration",
+          "description": "Concentration of urea in water. 32.5% is the proper concentration. SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_DEF_T",
+          "path": "Emissions.Generic",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 215,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "DEF tank temperature",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
+        },
+        {
+          "id": "EVOQUE_SAE_DEF_LVL",
+          "path": "Emissions.Generic",
+          "fmt": {
+            "bix": 24,
+            "len": 8,
+            "max": 100,
+            "mul": 100,
+            "div": 255,
+            "unit": "percent"
+          },
+          "name": "DEF tank level",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     },
@@ -6099,19 +6395,19 @@
         "from": 2025,
         "to": 2025
       },
-      "dbg": true,
-      "freq": 15,
+      "freq": 5,
       "signals": [
         {
-          "id": "EVOQUE_EXP_OBD_9E_BYTE0",
-          "path": "Engine",
+          "id": "EVOQUE_SAE_EXH_RATE",
+          "path": "Fuel.Generic",
           "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
+            "len": 16,
+            "max": 13107,
+            "div": 5,
+            "unit": "kilogramsPerHour"
           },
-          "name": "TEST Exhaust flow (raw first byte)",
-          "description": "Experimental MY2025: SAE mode 01 PID 9E advertised by the engine ECU in a historical Evoque log. Raw first byte only; full response retained in scan log, not a physical measurement."
+          "name": "Engine exhaust flow rate",
+          "description": "SAE J1979 definition from OBDb/SAEJ1979; positive response and scale decoded from MY2025 Evoque capture. Limited initial sample; not an OEM diagnostic reference."
         }
       ]
     }
