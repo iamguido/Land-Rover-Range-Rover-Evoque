@@ -5615,6 +5615,807 @@
           "description": "Experimental MY2025: 35 positive two-byte replies in scan 7A378FF2; Ford cross-platform scaling (unsigned BE16 * 25/8192), observed 29.55–75%. Signal identity and scaling remain unverified on Evoque."
         }
       ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05EF"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_05EF_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Engine oil pressure - desired (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x05EF. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_05EF_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Engine oil pressure - desired (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0416"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0416_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Glow plug, commanded status (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0416. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "054B"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_054B_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Oil life remaining (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x054B. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "054C"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_054C_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Dilution of oil with fuel (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x054C. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0322"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0322_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Corrected intake manifold absolute pressure (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0322. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "052C"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_052C_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Bank 1 manifold absolute pressure (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x052C. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0532"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0532_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Boost actuator control request (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0532. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0461"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0461_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Charge air temperature (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0461. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_0461_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Charge air temperature (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0466"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0466_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Throttle inlet pressure, desired (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0466. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_0466_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Throttle inlet pressure, desired (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05BE"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_05BE_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Turbo inlet pressure (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x05BE. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_05BE_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Turbo inlet pressure (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "096D"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_096D_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Variable geometry turbo duty cycle (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x096D. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_096D_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Variable geometry turbo duty cycle (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05CA"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 15,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_05CA_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Turbo exhaust gas intake temperature (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x05CA. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Source: OBDb/Land-Rover-Range-Rover-Velar, signalsets/v3/default.json, 7E0:2205CA.  Not validated on Defender MY2026."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0489"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0489_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Radiator outlet coolant temperature (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0489. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0328"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0328_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Electric thermostat heater duty (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0328. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03B9"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_03B9_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Fan speed, desired (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x03B9. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_03B9_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Fan speed, desired (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03DC"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_03DC_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Fuel pressure, high desired (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x03DC. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_03DC_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Fuel pressure, high desired (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03C2"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_03C2_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Fuel volume control duty (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x03C2. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03EA"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_03EA_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Fuel volume control valve current (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x03EA. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0548"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0548_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Fuel pressure, low actual (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0548. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_0548_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Fuel pressure, low actual (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: MY2026 experimental; candidate from OBDb/Ford-Kuga. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03DB"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_03DB_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Diesel particulate filter differential pressure sensor voltage (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x03DB. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Source: OBDb/Land-Rover-Range-Rover-Velar, signalsets/v3/default.json, 7E0:2203DB.  Not validated on Defender MY2026."
+        },
+        {
+          "id": "EVOQUE_EXP_SHARED_03DB_RAW16",
+          "path": "Engine",
+          "fmt": {
+            "len": 16,
+            "max": 65535,
+            "unit": "scalar"
+          },
+          "name": "TEST Diesel particulate filter differential pressure sensor voltage (raw BE16)",
+          "description": "Candidate only; unsigned first two payload bytes, no physical scaling. Source hypothesis: Source: OBDb/Land-Rover-Range-Rover-Velar, signalsets/v3/default.json, 7E0:2203DB.  Not validated on Defender MY2026."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "042C"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_042C_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Diesel particulate filter soot concentration, g/m3 (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x042C. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Source: OBDb/Land-Rover-Range-Rover-Velar, signalsets/v3/default.json, 7E0:22042C.  Not validated on Defender MY2026."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "D922"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_D922_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Diesel particulate filter pressure drop measured (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0xD922. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Source: OBDb/Land-Rover-Range-Rover-Velar, signalsets/v3/default.json, 7E0:22D922.  Not validated on Defender MY2026."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05CD"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_05CD_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Low pressure EGR measured position (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x05CD. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "05CE"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_05CE_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Low pressure EGR position sensor voltage (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x05CE. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: MY2026 experimental; candidate from Discovery Sport Ingenium I4 diesel workshop data logger (lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html); raw first byte only, full reply needed. Compatibility, payload encoding and physical units not confirmed on Defender; compare raw replies before relying on values."
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "0530"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_0530_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Absolute throttle position bank 1 (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x0530. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Land Rover Discovery Ingenium I4 2.0 diesel workshop manual, https://www.lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html"
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "03BA"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_03BA_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Ambient air temperature sensor voltage (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0x03BA. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Land Rover Discovery Ingenium I4 2.0 diesel workshop manual, https://www.lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html"
+        }
+      ]
+    },
+    {
+      "hdr": "7E0",
+      "rax": "7E8",
+      "cmd": {
+        "22": "DD02"
+      },
+      "filter": {
+        "from": 2025,
+        "to": 2025
+      },
+      "dbg": true,
+      "freq": 30,
+      "signals": [
+        {
+          "id": "EVOQUE_EXP_SHARED_DD02_B0",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "TEST Main ECU voltage supply (raw B0)",
+          "description": "Experimental MY2025 read-only UDS DID 0xDD02. Candidate only; identity and physical scaling are not validated on Evoque. Raw first payload byte. Source hypothesis: Land Rover Discovery Ingenium I4 2.0 diesel workshop manual, https://www.lrdisc.com/electronic_engine_controls_ingenium_i4_2_0l_diesel_diagnosis_and_testing-1020.html"
+        }
+      ]
     }
   ]
 }
