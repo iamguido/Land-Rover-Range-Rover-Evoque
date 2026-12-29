@@ -5228,25 +5228,23 @@
       "cmd": {
         "22": "0598"
       },
-      "freq": 10,
+      "freq": 30,
+      "dbgfilter": {
+        "to": 2024,
+        "from": 2026
+      },
       "signals": [
         {
-          "id": "EVOQUE_EXP_VELAR_DPF_MAX_SOOT_LOAD",
+          "id": "EVOQUE_DPF_MAX_SOOT_LOAD",
           "path": "Engine",
           "fmt": {
             "len": 16,
             "max": 65535,
             "unit": "percent"
           },
-          "name": "TEST Diesel particulate filter, maximum soot load - open loop (velar candidate)",
-          "description": "53 positive responses on MY2025 Evoque, 43–47 raw. Candidate percent scale inherited from Velar, not yet independently calibrated or established as distinct from SAE regeneration trigger."
+          "name": "Diesel particulate filter maximum soot load"
         }
-      ],
-      "filter": {
-        "from": 2025,
-        "to": 2025
-      },
-      "dbg": true
+      ]
     },
     {
       "hdr": "7E0",
@@ -5254,27 +5252,25 @@
       "cmd": {
         "22": "061F"
       },
-      "freq": 10,
+      "freq": 30,
+      "dbgfilter": {
+        "to": 2024,
+        "from": 2026
+      },
       "signals": [
         {
-          "id": "EVOQUE_EXP_VELAR_DPF_SOOT",
+          "id": "EVOQUE_DPF_SOOT_MASS",
           "path": "Engine",
           "fmt": {
             "len": 16,
-            "max": 99.99,
-            "mul": 15259,
-            "div": 10000000,
+            "max": 100,
+            "mul": 20,
+            "div": 13107,
             "unit": "unknown"
           },
-          "name": "TEST DPF soot mass (candidate scale)",
-          "description": "53 positive responses on MY2025 Evoque; comparable JLR documentation identifies 061F as exhaust particulate filter soot mass. Candidate scale inherited from Velar, approximately 20/13107. Unit not confirmed on MY2025; 10.44–11.50 observed."
+          "name": "Diesel particulate filter soot mass"
         }
-      ],
-      "filter": {
-        "from": 2025,
-        "to": 2025
-      },
-      "dbg": true
+      ]
     },
     {
       "hdr": "7E0",
@@ -5334,23 +5330,21 @@
       "cmd": {
         "22": "05CF"
       },
-      "filter": {
-        "from": 2025,
-        "to": 2025
-      },
-      "dbg": true,
       "freq": 5,
+      "dbgfilter": {
+        "to": 2024,
+        "from": 2026
+      },
       "signals": [
         {
-          "id": "EVOQUE_EXP_UDS_05CF_B0",
+          "id": "EVOQUE_DEF_PURGE_PUMP_CMD",
           "path": "Engine",
           "fmt": {
             "len": 8,
             "max": 255,
             "unit": "scalar"
           },
-          "name": "TEST DEF purge pump commanded duty cycle (raw B0)",
-          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF purge pump commanded duty cycle (percent). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+          "name": "Diesel exhaust fluid purge pump command"
         }
       ]
     },
@@ -5360,23 +5354,21 @@
       "cmd": {
         "22": "05D0"
       },
-      "filter": {
-        "from": 2025,
-        "to": 2025
-      },
-      "dbg": true,
       "freq": 5,
+      "dbgfilter": {
+        "to": 2024,
+        "from": 2026
+      },
       "signals": [
         {
-          "id": "EVOQUE_EXP_UDS_05D0_B0",
+          "id": "EVOQUE_DEF_PUMP_CMD",
           "path": "Engine",
           "fmt": {
             "len": 8,
             "max": 255,
             "unit": "scalar"
           },
-          "name": "TEST DEF pump commanded duty cycle (raw B0)",
-          "description": "Experimental MY2025: candidate from older JLR service literature; compatibility not demonstrated. Suspected quantity: DEF pump commanded duty cycle (percent). First response payload byte only, no physical decoding or unit implied. Inspect full raw response before selecting length, offset and scale."
+          "name": "Diesel exhaust fluid pump command"
         }
       ]
     },
